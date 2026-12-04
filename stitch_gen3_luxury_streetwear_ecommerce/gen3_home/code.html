@@ -1,0 +1,642 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GEN3 — BEYOND THE ORDINARY | Luxury Men&#39;s Streetwear</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5F5E5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E2E1',
+        'light-on-secondary-container': '#1C1B1B',
+        'light-tertiary': '#313030',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E6',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#1C1B1B',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#FFFFFF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#1C1B1B',
+        'dark-primary-container': '#1C1B1B',
+        'dark-on-primary-container': '#E5E2E1',
+        'dark-secondary': '#C9C6C5',
+        'dark-on-secondary': '#313030',
+        'dark-secondary-container': '#484646',
+        'dark-on-secondary-container': '#F4F0EF',
+        'dark-tertiary': '#CAC6C3',
+        'dark-on-tertiary': '#32302F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#353434',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#1C1B1B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Raleway"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary py-gutter-xs px-gutter-md text-center">
+      <p class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">
+        Complimentary Express Dispatch Across India • Direct WhatsApp Concierge
+      </p>
+    </div>
+
+    <!-- Shared Navigation Header -->
+    <header class="sticky top-0 z-50 bg-light-background border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-light-on-background hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+          <a href="../home/GEN3Home.html" class="flex flex-col leading-none">
+            <span class="font-display text-headline-md text-light-on-background tracking-tight" data-design-text-token="headline-md">GEN3</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Beyond The Ordinary</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../home/GEN3Home.html" class="font-headline text-label-lg uppercase text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Home</a>
+          <a href="../shop/GEN3Shop.html" class="font-headline text-label-lg uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="../shop/GEN3Shop.html?category=T-Shirts" class="font-headline text-label-lg uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">T-Shirts</a>
+          <a href="../shop/GEN3Shop.html?category=Accessories" class="font-headline text-label-lg uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Accessories</a>
+          <a href="../profile/GEN3Profile.html" class="font-headline text-label-lg uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Profile</a>
+          <a href="../contact/GEN3Contact.html" class="font-headline text-label-lg uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Working Instant Search Bar -->
+          <div class="relative hidden sm:block w-56 md:w-64">
+            <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-stretch border border-light-outline-variant focus-within:border-light-primary bg-light-background">
+              <input id="header-search-input" type="search" aria-label="Search products" placeholder="Search tees, caps..." class="w-full bg-transparent border-0 focus:ring-0 px-gutter-sm py-gutter-xs font-body text-body-sm text-light-on-background placeholder:text-light-outline" autocomplete="off">
+              <button type="submit" aria-label="Submit search" class="px-gutter-sm bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px]">search</span>
+              </button>
+            </form>
+            <div id="header-search-results" class="hidden absolute right-0 top-full mt-1 w-80 bg-light-background border border-light-primary z-50 max-h-96 overflow-y-auto"></div>
+          </div>
+
+          <a href="../profile/GEN3Profile.html" aria-label="Member Profile" class="inline-flex items-center justify-center w-10 h-10 text-light-on-background hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </a>
+
+          <a href="../cart/GEN3Cart.html" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 text-light-on-background hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="nav-cart-badge" class="absolute top-1 right-1 min-w-[16px] h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">0</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-background px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../home/GEN3Home.html" class="font-headline text-label-lg uppercase py-gutter-xs text-light-primary">Home</a>
+          <a href="../shop/GEN3Shop.html" class="font-headline text-label-lg uppercase py-gutter-xs text-light-on-surface-variant">Shop All</a>
+          <a href="../shop/GEN3Shop.html?category=T-Shirts" class="font-headline text-label-lg uppercase py-gutter-xs text-light-on-surface-variant">T-Shirts</a>
+          <a href="../shop/GEN3Shop.html?category=Accessories" class="font-headline text-label-lg uppercase py-gutter-xs text-light-on-surface-variant">Accessories</a>
+          <a href="../profile/GEN3Profile.html" class="font-headline text-label-lg uppercase py-gutter-xs text-light-on-surface-variant">Profile</a>
+          <a href="../contact/GEN3Contact.html" class="font-headline text-label-lg uppercase py-gutter-xs text-light-on-surface-variant">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative bg-light-primary text-light-on-primary overflow-hidden border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-center min-h-[540px] lg:min-h-[640px]">
+          <div class="lg:col-span-6 px-gutter-md lg:px-gutter-xl py-section z-10 flex flex-col gap-gutter-lg hero-reveal">
+            <p class="font-label text-label-md uppercase text-light-outline-variant" data-design-text-token="label-md">Autumn / Winter Capsule 03</p>
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+              GEN3 — BEYOND THE ORDINARY
+            </h1>
+            <p class="font-body text-body-lg text-light-surface-dim max-w-prose text-pretty" data-design-text-token="body-lg">
+              Architectural silhouettes crafted from 320 GSM combed cotton and precision monochrome hardware. Engineered for young men who refuse standard proportions.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="../shop/GEN3Shop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-background text-light-primary px-gutter-xl py-gutter-md font-headline text-label-lg uppercase hover:bg-light-surface-container-high transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Shop Now</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../shop/GEN3Shop.html?category=T-Shirts" class="inline-flex items-center justify-center border border-light-outline text-light-on-primary px-gutter-xl py-gutter-md font-headline text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Fits</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6 h-full min-h-[380px] lg:min-h-[640px] relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsr_a4jZnRdh5iqqO8tVbMcr4JSGHvgYnX7kI7RFe30vI3wz7flhlt-kQ8z5ClE9eiMIHLEOX65ym8_DdFncSqQXlKYK62WD6xH3ApDdP6zlGr9hlb_j-jsM6Qy6cOE-23iqari1gykSI1SOESr3us8mggkuqayU95YcB7n-XSNkBfIfLaXfDWiQSg71-wsz2pq9Vz5DcFGPyFuT5jn6fbLs3d6qqhcEo2reRaECUKSyMzPDm9MHgLLw" alt="GEN3 luxury streetwear male model in black oversized silhouette" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-transparent to-transparent opacity-60 lg:opacity-80 pointer-events-none"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 25% OFF – LIMITED TIME OFFER Sale Section -->
+      <section aria-labelledby="sale-offer-heading" class="border-b border-light-outline-variant bg-light-background">
+        <!-- Premium Sale Banner -->
+        <div class="bg-light-primary text-light-on-primary border-b border-light-outline-variant">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-label text-label-md uppercase tracking-widest text-light-outline-variant" data-design-text-token="label-md">25% OFF – LIMITED TIME OFFER</p>
+              <h2 id="sale-offer-heading" class="font-display text-display-md-mobile lg:text-display-md text-light-on-primary" data-design-text-token="display-md">UP TO 25% OFF</h2>
+              <p class="font-body text-body-md text-light-surface-dim max-w-prose">
+                Selected heavyweight monochrome T-shirts and signature accessories at an exclusive 25% seasonal privilege.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-md shrink-0">
+              <a href="../shop/GEN3Shop.html" class="inline-flex items-center justify-center gap-gutter-sm bg-light-background text-light-primary px-gutter-xl py-gutter-md font-headline text-label-lg uppercase hover:bg-light-surface-container-high transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Shop All Offers</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Offer Products Grid -->
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <p class="font-label text-label-sm uppercase text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-sm">Limited Time Privilege</p>
+              <h3 class="font-display text-headline-lg text-light-on-background" data-design-text-token="headline-lg">25% OFF — Curated T-Shirts &amp; Accessories</h3>
+            </div>
+            <span class="font-label text-label-md uppercase text-light-primary border border-light-primary px-gutter-md py-gutter-xs">25% OFF Applied</span>
+          </div>
+          <div id="sale-offer-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch"></div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl border-b border-light-outline-variant pb-gutter-md">
+          <div>
+            <p class="font-label text-label-sm uppercase text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-sm">Curated Selection</p>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-background" data-design-text-token="display-md">Featured Products</h2>
+          </div>
+          <a href="../shop/GEN3Shop.html" class="font-headline text-label-lg uppercase text-light-primary hover:underline inline-flex items-center gap-gutter-xs" data-design-text-token="label-lg">
+            <span>View Full Catalog</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </div>
+        <div id="featured-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch"></div>
+      </section>
+
+      <!-- T-Shirt Collection Showcase (10 Silhouettes) -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <p class="font-label text-label-sm uppercase text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-sm">10 Distinct Silhouettes</p>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-background" data-design-text-token="display-md">T-Shirt Collection</h2>
+            </div>
+            <a href="../shop/GEN3Shop.html?category=T-Shirts" class="font-headline text-label-lg uppercase text-light-primary hover:underline inline-flex items-center gap-gutter-xs" data-design-text-token="label-lg">
+              <span>Shop All 10 Fits</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+          <div id="tshirts-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-gutter-md items-stretch"></div>
+        </div>
+      </section>
+
+      <!-- New Arrivals & Best Sellers -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+          <!-- New Arrivals -->
+          <div>
+            <div class="flex items-end justify-between border-b border-light-outline-variant pb-gutter-md mb-gutter-lg">
+              <div>
+                <p class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Drop 03</p>
+                <h2 class="font-display text-headline-lg text-light-on-background" data-design-text-token="headline-lg">New Arrivals</h2>
+              </div>
+              <a href="../shop/GEN3Shop.html?tag=new" class="font-headline text-label-lg uppercase text-light-primary hover:underline">Explore</a>
+            </div>
+            <div id="new-arrivals-grid" class="grid grid-cols-2 gap-gutter-md items-stretch"></div>
+          </div>
+
+          <!-- Best Sellers -->
+          <div>
+            <div class="flex items-end justify-between border-b border-light-outline-variant pb-gutter-md mb-gutter-lg">
+              <div>
+                <p class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Most Requested</p>
+                <h2 class="font-display text-headline-lg text-light-on-background" data-design-text-token="headline-lg">Best Sellers</h2>
+              </div>
+              <a href="../shop/GEN3Shop.html?tag=bestseller" class="font-headline text-label-lg uppercase text-light-primary hover:underline">Explore</a>
+            </div>
+            <div id="best-sellers-grid" class="grid grid-cols-2 gap-gutter-md items-stretch"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessories Collection -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <p class="font-label text-label-sm uppercase text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-sm">Hardware &amp; Leather</p>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-background" data-design-text-token="display-md">Accessories Collection</h2>
+            </div>
+            <a href="../shop/GEN3Shop.html?category=Accessories" class="font-headline text-label-lg uppercase text-light-primary hover:underline inline-flex items-center gap-gutter-xs" data-design-text-token="label-lg">
+              <span>Shop All Accessories</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+          <div id="accessories-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch"></div>
+        </div>
+      </section>
+
+      <!-- Brand Story Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 aspect-[4/3] bg-light-surface-container overflow-hidden border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDljKYw_CVLE69T9AH5ZUAA5YQsutzLS7_Oy3NP4Koc6vJj7tHs3bIw7uTUMVqJcNvISjr7OuQpuEZLXJA6368aoX6MdMdZMHEq68jgaG8uqijYQY4636iXTJNzrtbNHVxtdd0gPzmZ7y4UUEN3x5QL3zj4l7p6JN2RaS98rAfTrWri70nTvjQJgHQk0u-NwHQOZnRehEAnOf6isc3bUqGkDwYTgY3QjzYuGlbKyCsLr_5GLotm" alt="GEN3 Atelier fabric rolls and pattern studio" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <p class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">The GEN3 Manifesto</p>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-background text-balance" data-design-text-token="display-md">Engineered Beyond The Ordinary</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Born from an obsession with architectural drape and monochrome restraint, GEN3 strips away seasonal noise. Every garment begins with custom-milled 320 GSM Supima cotton, reinforced collars, and precision-cut fits tested on real street silhouettes.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              We operate direct-to-client with personal WhatsApp concierge ordering, ensuring every piece arrives with boutique-grade inspection and zero middleman markup.
+            </p>
+            <div class="pt-gutter-sm">
+              <a href="../contact/GEN3Contact.html" class="inline-flex items-center justify-center border border-light-primary text-light-primary px-gutter-xl py-gutter-md font-headline text-label-lg uppercase hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Visit Our Atelier</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section class="bg-light-surface-container border-t border-light-outline-variant py-section">
+        <div class="max-w-2xl mx-auto px-gutter-md text-center flex flex-col items-center gap-gutter-md">
+          <p class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Private Drop Access</p>
+          <h2 class="font-display text-headline-lg text-light-on-background" data-design-text-token="headline-lg">Join The GEN3 Inner Circle</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Receive early access to numbered monochrome capsules, restock alerts, and private lookbook invitations.
+          </p>
+          <form id="newsletter-form" class="w-full max-w-md flex flex-col sm:flex-row gap-gutter-sm mt-gutter-xs">
+            <input id="newsletter-email" type="email" required placeholder="Enter your email address" aria-label="Email address" class="flex-1 bg-light-background border border-light-outline-variant focus:border-light-primary focus:ring-0 px-gutter-md py-gutter-sm font-body text-body-md text-light-on-background placeholder:text-light-outline">
+            <button type="submit" class="bg-light-primary text-light-on-primary px-gutter-xl py-gutter-sm font-headline text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Subscribe</span>
+            </button>
+          </form>
+          <p id="newsletter-status" class="font-label text-label-sm text-light-primary hidden"></p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Premium Monochrome Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-lg text-light-on-primary">GEN3</span>
+          <p class="font-label text-label-sm uppercase text-light-outline-variant">Beyond The Ordinary</p>
+          <p class="font-body text-body-sm text-light-surface-dim mt-gutter-xs">
+            International luxury streetwear house specializing in heavyweight monochrome silhouettes and architectural accessories.
+          </p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-headline text-label-lg uppercase text-light-on-primary mb-gutter-xs">Collections</h3>
+          <a href="../shop/GEN3Shop.html?category=T-Shirts" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">T-Shirt Collection</a>
+          <a href="../shop/GEN3Shop.html?category=Accessories" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">Accessories</a>
+          <a href="../shop/GEN3Shop.html?tag=new" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">New Arrivals</a>
+          <a href="../shop/GEN3Shop.html?tag=bestseller" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">Best Sellers</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-headline text-label-lg uppercase text-light-on-primary mb-gutter-xs">Client Care</h3>
+          <a href="../cart/GEN3Cart.html" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">Shopping Bag</a>
+          <a href="../checkout/GEN3Checkout.html" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">WhatsApp Checkout</a>
+          <a href="../profile/GEN3Profile.html" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">Member Profile</a>
+          <a href="../contact/GEN3Contact.html" class="font-body text-body-sm text-light-surface-dim hover:text-light-on-primary">Contact Atelier</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-headline text-label-lg uppercase text-light-on-primary mb-gutter-xs">WhatsApp Concierge</h3>
+          <p class="font-body text-body-sm text-light-surface-dim">Direct orders &amp; styling inquiries:</p>
+          <a href="https://wa.me/917902392766" target="_blank" rel="noopener" class="font-label text-label-md text-light-on-primary underline mt-gutter-xs">+91 7902392766</a>
+          <p class="font-body text-body-sm text-light-outline-variant mt-gutter-sm">Mon – Sun, 10:00 – 21:00 IST</p>
+        </div>
+      </div>
+      <div class="border-t border-light-tertiary py-gutter-md px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-label text-label-sm text-light-outline-variant">© 2026 GEN3 ATELIER. ALL RIGHTS RESERVED.</p>
+        <p class="font-label text-label-sm text-light-outline-variant uppercase">Black &amp; White Monochrome Edition</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Quick Add Toast -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md border border-light-outline-variant z-50 hidden items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px]">check_circle</span>
+    <span id="toast-message" class="font-label text-label-md uppercase">Added to bag</span>
+  </div>
+
+  <script data-stitch-original-script="ef21b782ab578999===../../images/tee_oversized.jpg|||94d9bb25c0526ef9===../../images/tee_regular.jpg|||610d70d17ced47b6===../../images/tee_boxy.jpg|||1df18a07cc4a6587===../../images/tee_dropshoulder.jpg|||b557b971de5eefbe===../../images/tee_graphic.jpg|||6c9950d3e178a579===../../images/tee_minimalist.jpg|||c7647e80f29d312e===../../images/tee_plain.jpg|||2c7c0cb34c94bf59===../../images/tee_typography.jpg|||6486d94eeeef21fd===../../images/tee_streetwear.jpg|||65e5ed7c97b54a02===../../images/tee_printed.jpg|||c6f1874aedaa2931===../../images/acc_cap.jpg|||5c742e18c539d4aa===../../images/acc_wallet.jpg|||eece311e78201e60===../../images/acc_watch.jpg|||94d65a10d83b6a19===../../images/acc_sunglasses.jpg|||dea3ec2e3289c28f===../../images/acc_belt.jpg|||72c0732559b56e7a===../../images/acc_bag.jpg|||d43a00a4fd8b9839===../../images/acc_bracelet.jpg|||74a3bc2f5b441a57===../../images/acc_chain.jpg|||ef21b782ab578999===../../images/tee_oversized.jpg|||eece311e78201e60===../../images/acc_watch.jpg">
+    const GEN3_PRODUCTS = [
+      { id: 'tee-01', name: 'Monolith Oversized Tee', category: 'T-Shirts', type: 'Oversized T-Shirts', price: 2999, discountPrice: 2499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDCplgSuK7OYgLqKFlBW-bM4WShMvcBpkMnJGO50VPaAARdMxvc6na62J41tZlpEVox7zZMcXVMFuFPGFcWjb1ngC6EcZrh2LMjO3OjDI3o3EqcWq95eaNZkII9qwZV-WYqKZ_WXWRzJnTJd9ue3XQicwni65vwRtU12vLOEZOy3D0ZzKjZh5PU1Cw8bWhDI6NrahCc3wtfbO_3oyDhLZ5XszCEKz2zcTDOP06mldjgc0bbzuWc4Qw', colors: ['Obsidian Black', 'Chalk White'], sizes: ['S', 'M', 'L', 'XL'], tags: ['featured', 'bestseller'], badge: 'Featured', description: 'Heavyweight 320 GSM combed cotton with dropped shoulders and elongated sleeves.' },
+      { id: 'tee-02', name: 'Atelier Regular Fit Tee', category: 'T-Shirts', type: 'Regular Fit T-Shirts', price: 2299, discountPrice: 1899, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAyTPyLk6wLV9HTRz4-1pHft6Lq771mha-ZBLUo2Fy8_RuioJU2wC8_JRwMo8DVBDSp101rufUsPS9O3AGw9LVSHdZpleXmtgvkUGWMFfQ17E1ym1Cvc8m8gwXoJnvHTSgoveZ3stdNBGNZ1FQ57Z1YwqGjhEcVnQYBslzi3d1iLGaz73Yu8ddKN2GEZ3XO7gcBoDJv93QRpynYlHd6qu8o8Xtde-moQ26mXGCZQRdbm1uHjFzZ', colors: ['Optic White', 'Jet Black'], sizes: ['S', 'M', 'L', 'XL'], tags: ['new', 'bestseller'], badge: 'New', description: 'Tailored everyday proportion in double-mercerized optic white cotton.' },
+      { id: 'tee-03', name: 'Slate Boxy Cropped Tee', category: 'T-Shirts', type: 'Boxy Fit T-Shirts', price: 2799, discountPrice: 2299, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBd-iqTQxPziJ4iPyKeU93yiA9okC3m3nDf4ZEK05LBakOb4xjjdXKoJ2KLm9tm39eNYR4-oDsXMZfXdkMQJwDQLRbtJHlaxPQfmG81lYhsuMUiseSK0eUPVYMHFrq_I8HWWf9FBWOFKHcR1d8KrXUhQqTbSFcQIFgywR3nfEJqLd_iIlHEiFqZlsZ7DTJH01sJY-XjuQWxeLDtjIdvzWr7i5d_vV7SYfuDqbh9BCtm1UE', colors: ['Washed Slate', 'Obsidian Black'], sizes: ['S', 'M', 'L', 'XL'], tags: ['featured', 'new'], badge: 'New', description: 'Architectural boxy cut with structured collar rib and slightly cropped hem.' },
+      { id: 'tee-04', name: 'Bone Drop-Shoulder Tee', category: 'T-Shirts', type: 'Drop Shoulder T-Shirts', price: 2899, discountPrice: 2399, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAkyXiiq99ymaWpv9vrP2ozjMHVsLPd6zpqotz1URlwRV3MD4yHZKLhxtz4Jui_LqwzxzjPkc-mRX9xU7oku4WrVrck1bFjr5fqrWtP7ROnm8DqQMyaddX4uDQQN2KXO6b3nVHvKhTl_zmTun2R1Ud6JhMz3S686b5e9qLA2KBXJ__WiecdXu7cIVwJeO2WXGYedvGGRA-zMhUqiA91LiixG6SnuPTGXAUE0NJtWOvxFvR1PlOfVzPPCqWl', colors: ['Bone White', 'Charcoal'], sizes: ['M', 'L', 'XL'], tags: ['new'], badge: 'Drop 03', description: 'Relaxed shoulder seam engineered for clean layering under tailored outerwear.' },
+      { id: 'tee-05', name: 'Vector Geometric Graphic Tee', category: 'T-Shirts', type: 'Graphic Print T-Shirts', price: 3299, discountPrice: 2699, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCoErQK2dxYzj3QQKxyGSK-hIrDjqBuO3MojvtE3BND6aZrf2eEZP8gnBSO-zfaFPHj8rZBch0kZKVvYBDfkEvWomBZVd1ThQAMT9X4CSjz0gbQYbviIphrJxy8KAhZxdyhPk0LjmU8F-HJK7Tk0M2lWqtIPeS8sPhOSU68DdF-wq_5qveTNCB3hIKbHGkXqOJvZUuX2qQjsT_4vtsUySq1RztXmBp69UJ0FDEfhDmRfAfzyo4M', colors: ['Jet Black'], sizes: ['S', 'M', 'L', 'XL'], tags: ['featured', 'bestseller'], badge: 'Best Seller', description: 'High-density matte screenprint featuring GEN3 architectural geometry.' },
+      { id: 'tee-06', name: 'Zero-Seam Minimalist Tee', category: 'T-Shirts', type: 'Minimalist T-Shirts', price: 2599, discountPrice: 2199, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCGm2phTR3txR8f6eYV0lk-nY8dfXNTtjHEPSmfoJHflkySbiXyc4WOm2YQ4gvJAM8nziP2KyKFz9ePInuXMXFsNSFTLCtwgbO3g9kP2uz6J7g6Qd39VrXHMN-w95yznK-lNV0pNFdO7Fyl4gGWNiXb3x7tSM-JY_4f9O_PL0z19METrkP-b0XFIpHDPdUQhAgR7ig60cfKczbKwXou04f-QP6VybI0EtyN2JwzSFzzIPodAWuOHTOG1w', colors: ['Matte Obsidian', 'Stone'], sizes: ['S', 'M', 'L', 'XL'], tags: ['featured'], badge: 'Minimal', description: 'Clean mock-neck collar with tonal flatlock stitching and zero external branding.' },
+      { id: 'tee-07', name: 'Supima Plain Heavy Tee', category: 'T-Shirts', type: 'Plain Premium T-Shirts', price: 2199, discountPrice: 1799, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBmLf7Fi30pflFFLUKiybByF9t5QEsyVLIQbeQAI79OTbiOvOoHfJ2VjopFFHoI_oh1TCDweG_BCzK8lGPOWZFAOljc92ifYHLnniRrqMxH8xOmpTSmU4Jwxe-53adHZ3x-Z0OKJBqmnCaBkMCKns0fLokGuJb9Rt65FYFKVpBr2dc6KMOMXQVXxFe6ujOUijxnRN2R8Pbyjr3sHRzirfdLhkZ25Bsx8Z8LagWbmzzY5jfY', colors: ['Heather Ash', 'Obsidian Black', 'Optic White'], sizes: ['S', 'M', 'L', 'XL'], tags: ['bestseller'], badge: 'Core', description: 'Pure long-staple Supima cotton jersey with bio-washed ultra-smooth handfeel.' },
+      { id: 'tee-08', name: 'Swiss Grid Typography Tee', category: 'T-Shirts', type: 'Typography T-Shirts', price: 3199, discountPrice: 2599, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAIUmvZwPkPpf_fBw5fkK2SC5O04Siua1Bm1-YkId41Mfi5Wyj4OyWUfOLswli0eiVvnNDluLa6AYHaxgVIFR4y5THmgFpHwvGZ4u7hL3z3VX-XKkEvroZMeLaDYUJh-3GoWD2u_TW6eWU5douW2FkexpQFp_JbiVQpufx_u-vn17W-dKAOhrP2U5n99Cz3ilL9W87wMrSJnTKUGBoCzQkyyNHvY68g4v_FTKMIdTcivEwHxOLYIYoTUw', colors: ['Jet Black', 'Optic White'], sizes: ['S', 'M', 'L', 'XL'], tags: ['new', 'bestseller'], badge: 'New', description: 'Bold Swiss-style typographic manifesto printed in crisp puff-ink contrast.' },
+      { id: 'tee-09', name: 'Distressed Vintage Street Tee', category: 'T-Shirts', type: 'Streetwear T-Shirts', price: 3499, discountPrice: 2899, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBq0-9sGhafpe2uZNGVQhE2kTs0gaFdBgWQla0NjtQTyedYAONBCM9zi18uO5bzHVxyeFP28eRRh51PLaOK53kk5Y55eiK5szhGdYy4nvRbwYtf5cPnttlISVjq-ysFES-H6ur1CZamWrtYCLthfVnl0569VgwSbwqc7rcTtTmzuLNlcZPRJSgGzOQtGdfKjWZxjuj9zII7d3rh7CraEPkIfnyIYaMhxihBs7iXryTricEEiLA9ZR9c-Q', colors: ['Vintage Charcoal'], sizes: ['M', 'L', 'XL'], tags: ['featured', 'new'], badge: 'Limited', description: 'Enzyme-washed vintage charcoal finish with subtle raw-edge hem detailing.' },
+      { id: 'tee-10', name: 'Halftone Atelier Printed Tee', category: 'T-Shirts', type: 'Printed T-Shirts', price: 3099, discountPrice: 2499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBAsn78kjxZGwnyotzYyLDVo2e5ClSabMDj8bnagk1ZNGc2NrC7V4orY8IUgrkmuhpFgAckliA4YJu8D5p2JrU3TEQJy6375FQXKbDwOB7oxntSDPHnUqrd2M2H_DZfcFb00MY5pOzdlJSyaLDiCxMAXK-CMCNWotUj0G-ICZxZjRty7DM0mvt5tvQbR6YJDxHnnuwLt5OdVao1qjyTcdoThDXBXSvUngHp2hGtkmuxuiCVAmVK', colors: ['Ivory', 'Obsidian Black'], sizes: ['S', 'M', 'L', 'XL'], tags: ['new'], badge: 'New', description: 'Monochrome halftone photographic art print on heavyweight ivory jersey.' },
+      { id: 'acc-01', name: 'Wool-Twill 6-Panel Cap', category: 'Accessories', type: 'Caps', price: 1799, discountPrice: 1499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCrvMi-JeKhNlEX7rc5vvdj3Iva7p-o0HeVsGCOxvO5H3VYoO4Za3Nkkxs8duK6DHMtmxh6m5WSMzwzZqn-3eb6EvMV5BqRv62rhsM4b7Z_YqIt3S1_2_gBuGWEPAsU-j-pSfuu919l-dwahMEm6cxluWid-DrnDw73M61D57z-9KJEPlZSJvrn1p3vtd33FkILsWV7Aq1BGlfHb06MK9cFf9Pz0aPgAvhnqvYh3M4TJCc', colors: ['Matte Black'], sizes: ['One Size'], tags: ['bestseller'], badge: 'Best Seller', description: 'Structured 6-panel wool-twill cap with tonal 3D GEN3 embroidery.' },
+      { id: 'acc-02', name: 'Pebbled Leather Cardholder', category: 'Accessories', type: 'Wallets', price: 2499, discountPrice: 1999, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCZbVgHpFBasrTqifqZtmvZqVQTFCwHbJmv-azDaM30cyZz1XkWu3D4CZr-am64z8GOQTo0moAIBZHSAjftJLIJePHBTdf-4xP59_GqWNMnSps1q6rdnqYsAzzXpN9JOLKywTG2XN6glG5vjRJd_SZ3ExSR3IDGuQs_phu_pK86v2q-57KfMIEFlgE3hnwA0TdrH_tFEggW_iSDII7B3zMPOY55HsQUz60Tm75M1wCmANHbdq8', colors: ['Obsidian Black'], sizes: ['One Size'], tags: ['featured'], badge: 'Leather', description: 'Full-grain Italian pebbled calfskin bifold cardholder with 6 precision slots.' },
+      { id: 'acc-03', name: 'Chrono Stealth Steel Watch', category: 'Accessories', type: 'Watches', price: 8999, discountPrice: 7499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBKQPhv0SVUryUT9qv-DbU9geNYBi5tYt9iUSvHDg7HNjHxXWt0T41GUmAaZ0DP6aNiSEzaZZdND_vNfdWjRY5sYWxmV3dbTsdYdIg187KKdXYw_sOyHshpJxY8lJpS1ImyfGIe9oKGG7PWgjG8ls4zPxpimmqOS87HqlrL3klb3xACWpdxvVMMLNeDXLXpY4v-tmefs2QxYLM9CTaSv-Wuz6nwWvlIoH-t_4zSBO-Uit0Sxg', colors: ['Matte Black'], sizes: ['40mm'], tags: ['featured', 'bestseller'], badge: 'Signature', description: '40mm matte black PVD stainless steel case with sapphire crystal and mesh strap.' },
+      { id: 'acc-04', name: 'Acetate Frame Sunglasses', category: 'Accessories', type: 'Sunglasses', price: 3999, discountPrice: 3299, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDCxQtmWpB4H4yQsSLQvFrAdkJH9LewHbWe_c0uoh99GtuuyEkDD-klk6Xma6mJRrOf4veHqledS8tKOXk37ON-VerKozzE5TofJMH1T3YkldzO1RdTrVaUhRSUZxhPI83AajKzGLLkAkECkuE2ZGtjjpLN83Qmh6nWG1FPiYjj0BuicpxcMVIE4aF0EQjBO-efvsj-NrR0IC1YNtn3b92YT70XS3Y15gE_OQ3BYuEd2Hz8y_bSY5JNWw', colors: ['Jet Black'], sizes: ['One Size'], tags: ['new'], badge: 'New', description: 'Hand-finished thick-rimmed black acetate frames with UV400 smoked lenses.' },
+      { id: 'acc-05', name: 'Calfskin Architectural Belt', category: 'Accessories', type: 'Belts', price: 2799, discountPrice: 2299, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBMj25N8ho3L8zyeeiCKj1ICN6eSDaQlxuwdXqvnVNntoAl4jDBeAv6L0zTNHh3mR23MaiZYkVfrz6cfSuTDv3w_pRtRzPaxIqDVFx_oTrNPmeqjmWHR8P55pIY1kyEiBSGE6_RpR8P5i12LfmcAWQurQqa-nYnuAicfOoVNGiqDDsHUddyPb2x1BEwPYA-aUGUibSY8YtvgKaiQNorrM6diWC7W5Afh0Wx8Drw6vyJkTwB', colors: ['Obsidian Black'], sizes: ['30', '32', '34', '36'], tags: ['bestseller'], badge: 'Core', description: 'Full-grain black leather belt anchored by a brushed gunmetal geometric buckle.' },
+      { id: 'acc-06', name: 'Ballistic Crossbody Messenger', category: 'Accessories', type: 'Bags', price: 5499, discountPrice: 4699, image: 'https://lh3.googleusercontent.com/aida/ALJJyrD6lZVqg2251K3wYaZyoiUcc19dG98LVmLlpOkamIjIqZ1YLUiiQfz_bNtxRNbhGRFH5cJ9l10sc2Il_gTjmV2X9PTNHXT91kUNex0g-3Jcx6GV6ViTINoaYSDj6an68m2FLe1HecQFjmJnW4aMKIUSoCI7xEigRC0MySKtve0HKzXeajUgia8LMu-sLaX78-dNVhJPgF00eCEdTXtffHFKAmPuJpU8s-ihKhR13AbdjsQ', colors: ['Matte Black'], sizes: ['One Size'], tags: ['featured', 'new'], badge: 'New', description: 'Water-resistant 1680D ballistic nylon crossbody with anodized magnetic clasp.' },
+      { id: 'acc-07', name: 'Brushed Silver Cuban Bracelet', category: 'Accessories', type: 'Bracelets', price: 3499, discountPrice: 2899, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDq2TkKE2nuvZZkIGKWX6BQxAtZBahtJVgsL0OdNpcowRVHgCHGWNl8DzdID-R5tX2FFnqUwApfpgOo_MPfeqM0DlmHgT_rLavew-qYs1omxoIVgvUtRFgZumGomUb5oIqlP-s4sLcMMYvn_rQr4oR3UTyrOGEU8IpOUubjgBBAr5uRKVzs06H7NTA-KrVKwjjw1vpLj6rfB-40X_K2eRcEzzHUCrhgABkIhjgCGgDKOrqpeZpWIg', colors: ['Oxidized Silver'], sizes: ['S/M', 'L/XL'], tags: ['new'], badge: '925 Silver', description: 'Heavyweight brushed sterling silver Cuban link cuff with concealed box clasp.' },
+      { id: 'acc-08', name: 'Oxidized Box-Link Chain', category: 'Accessories', type: 'Chains', price: 3999, discountPrice: 3399, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAM8xG01MTn3iQOuGTjSb7yn55RSf0d0K2OvPqYEpBfB5yxRsYbaXrRuXrz0xnY4rgQachafyEgvUEO50GmV8Zvp1TtSHl1vRSAOWVR9efCCOMX0RAOdW-8BvRP55_IxWfDJPLODoPTyyJkDnI5y8n5XlB6tZhm7rCHxGIZuaxy3igxiZVcVf6MIP9H5EiqprMU1Cs19nrog89BDIesuvSQi06_mdiSwvphPwPfzg55vqK5QQ', colors: ['Sterling Silver'], sizes: ['50cm', '55cm'], tags: ['featured', 'bestseller'], badge: 'Best Seller', description: 'Oxidized 925 sterling silver box-link chain engineered for solo or layered wear.' }
+    ];
+
+    function getCart() {
+      try {
+        const raw = localStorage.getItem('gen3_cart');
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return [
+        { id: 'tee-01', name: 'Monolith Oversized Tee', price: 2499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDCplgSuK7OYgLqKFlBW-bM4WShMvcBpkMnJGO50VPaAARdMxvc6na62J41tZlpEVox7zZMcXVMFuFPGFcWjb1ngC6EcZrh2LMjO3OjDI3o3EqcWq95eaNZkII9qwZV-WYqKZ_WXWRzJnTJd9ue3XQicwni65vwRtU12vLOEZOy3D0ZzKjZh5PU1Cw8bWhDI6NrahCc3wtfbO_3oyDhLZ5XszCEKz2zcTDOP06mldjgc0bbzuWc4Qw', size: 'L', color: 'Obsidian Black', qty: 1 },
+        { id: 'acc-03', name: 'Chrono Stealth Steel Watch', price: 7499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBKQPhv0SVUryUT9qv-DbU9geNYBi5tYt9iUSvHDg7HNjHxXWt0T41GUmAaZ0DP6aNiSEzaZZdND_vNfdWjRY5sYWxmV3dbTsdYdIg187KKdXYw_sOyHshpJxY8lJpS1ImyfGIe9oKGG7PWgjG8ls4zPxpimmqOS87HqlrL3klb3xACWpdxvVMMLNeDXLXpY4v-tmefs2QxYLM9CTaSv-Wuz6nwWvlIoH-t_4zSBO-Uit0Sxg', size: '40mm', color: 'Matte Black', qty: 1 }
+      ];
+    }
+
+    function saveCart(cart) {
+      try { localStorage.setItem('gen3_cart', JSON.stringify(cart)); } catch (e) {}
+      updateCartBadge(cart);
+    }
+
+    function updateCartBadge(cart) {
+      const count = (cart || getCart()).reduce((sum, item) => sum + item.qty, 0);
+      const badge = document.getElementById('nav-cart-badge');
+      if (badge) badge.textContent = count;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      const text = document.getElementById('toast-message');
+      if (!toast || !text) return;
+      text.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2400);
+    }
+
+    function quickAdd(productId) {
+      const p = GEN3_PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      const cart = getCart();
+      const size = p.sizes[0];
+      const color = p.colors[0];
+      const existing = cart.find(i => i.id === p.id && i.size === size && i.color === color);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: p.id, name: p.name, price: p.discountPrice, image: p.image, size, color, qty: 1 });
+      }
+      saveCart(cart);
+      showToast(`${p.name} added to bag`);
+    }
+
+    function renderProductCard(p, compact = false) {
+      return `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+          <a href="../product-details/GEN3ProductDetails.html?id=${p.id}" class="block aspect-[3/4] bg-light-surface-container-low overflow-hidden relative">
+            <img src="${p.image}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            ${p.badge ? `<span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs font-label text-label-sm uppercase">${p.badge}</span>` : ''}
+          </a>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+            <p class="font-label text-label-sm text-light-on-surface-variant uppercase">${p.type}</p>
+            <a href="../product-details/GEN3ProductDetails.html?id=${p.id}" class="font-headline ${compact ? 'text-body-md font-semibold' : 'text-title-md'} text-light-on-background hover:underline">${p.name}</a>
+            <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+              <span class="font-label text-body-md font-semibold text-light-on-background tabular-nums">₹${p.discountPrice.toLocaleString('en-IN')}</span>
+              <span class="font-label text-body-sm text-light-on-surface-variant line-through tabular-nums">₹${p.price.toLocaleString('en-IN')}</span>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="quickAdd('${p.id}')" class="w-full bg-light-primary text-light-on-primary py-gutter-sm font-headline text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Add to Bag</span>
+            </button>
+          </footer>
+        </article>
+      `;
+    }
+
+    function renderSaleCard(p) {
+      const salePrice = Math.round(p.price * 0.75);
+      return `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col h-full hover:border-light-primary transition-colors duration-state-change">
+          <a href="../product-details/GEN3ProductDetails.html?id=${p.id}" class="block aspect-[3/4] bg-light-surface-container-low overflow-hidden relative">
+            <img src="${p.image}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs font-label text-label-sm uppercase">25% OFF</span>
+          </a>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+            <p class="font-label text-label-sm text-light-on-surface-variant uppercase">${p.type}</p>
+            <a href="../product-details/GEN3ProductDetails.html?id=${p.id}" class="font-headline text-title-md text-light-on-background hover:underline">${p.name}</a>
+            <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+              <span class="font-label text-body-md font-semibold text-light-on-background tabular-nums">₹${salePrice.toLocaleString('en-IN')}</span>
+              <span class="font-label text-body-sm text-light-on-surface-variant line-through tabular-nums">₹${p.price.toLocaleString('en-IN')}</span>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <a href="../product-details/GEN3ProductDetails.html?id=${p.id}" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary py-gutter-sm font-headline text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Shop Now</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+      `;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateCartBadge();
+
+      const saleIds = ['tee-01', 'tee-03', 'tee-05', 'tee-08', 'acc-01', 'acc-03', 'acc-06', 'acc-08'];
+      const saleItems = saleIds.map(id => GEN3_PRODUCTS.find(p => p.id === id)).filter(Boolean);
+      document.getElementById('sale-offer-grid').innerHTML = saleItems.map(p => renderSaleCard(p)).join('');
+
+      document.getElementById('featured-grid').innerHTML = GEN3_PRODUCTS.filter(p => p.tags.includes('featured')).slice(0, 4).map(p => renderProductCard(p)).join('');
+      document.getElementById('tshirts-grid').innerHTML = GEN3_PRODUCTS.filter(p => p.category === 'T-Shirts').map(p => renderProductCard(p, true)).join('');
+      document.getElementById('new-arrivals-grid').innerHTML = GEN3_PRODUCTS.filter(p => p.tags.includes('new')).slice(0, 2).map(p => renderProductCard(p)).join('');
+      document.getElementById('best-sellers-grid').innerHTML = GEN3_PRODUCTS.filter(p => p.tags.includes('bestseller')).slice(0, 2).map(p => renderProductCard(p)).join('');
+      document.getElementById('accessories-grid').innerHTML = GEN3_PRODUCTS.filter(p => p.category === 'Accessories').map(p => renderProductCard(p)).join('');
+
+      // Mobile drawer
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-menu-drawer');
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+      }
+
+      // Header instant search
+      const searchInput = document.getElementById('header-search-input');
+      const searchResults = document.getElementById('header-search-results');
+      const searchForm = document.getElementById('header-search-form');
+      if (searchInput && searchResults) {
+        searchInput.addEventListener('input', () => {
+          const q = searchInput.value.trim().toLowerCase();
+          if (!q) { searchResults.classList.add('hidden'); return; }
+          const matches = GEN3_PRODUCTS.filter(p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.type.toLowerCase().includes(q));
+          if (matches.length === 0) {
+            searchResults.innerHTML = `<div class="p-gutter-md font-body text-body-sm text-light-on-surface-variant">No pieces matching "${searchInput.value}".</div>`;
+          } else {
+            searchResults.innerHTML = matches.slice(0, 6).map(p => `
+              <a href="../product-details/GEN3ProductDetails.html?id=${p.id}" class="flex items-center gap-gutter-sm p-gutter-sm border-b border-light-outline-variant hover:bg-light-surface-container-low">
+                <img src="${p.image}" alt="${p.name}" class="w-12 h-16 object-cover bg-light-surface-container">
+                <div class="flex-1 min-w-0">
+                  <p class="font-headline text-body-sm font-semibold text-light-on-background truncate">${p.name}</p>
+                  <p class="font-label text-label-sm text-light-on-surface-variant uppercase">${p.type}</p>
+                  <p class="font-label text-label-sm text-light-primary tabular-nums">₹${p.discountPrice.toLocaleString('en-IN')}</p>
+                </div>
+              </a>
+            `).join('') + `<a href="../shop/GEN3Shop.html?q=${encodeURIComponent(searchInput.value.trim())}" class="block p-gutter-sm text-center font-headline text-label-md uppercase bg-light-surface-container-low hover:bg-light-primary hover:text-light-on-primary">View all ${matches.length} results</a>`;
+          }
+          searchResults.classList.remove('hidden');
+        });
+        document.addEventListener('click', (e) => {
+          if (!searchForm.contains(e.target) && !searchResults.contains(e.target)) searchResults.classList.add('hidden');
+        });
+        searchForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          window.location.href = `../shop/GEN3Shop.html?q=${encodeURIComponent(searchInput.value.trim())}`;
+        });
+      }
+
+      // Newsletter
+      const nlForm = document.getElementById('newsletter-form');
+      const nlStatus = document.getElementById('newsletter-status');
+      if (nlForm && nlStatus) {
+        nlForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          nlStatus.textContent = 'Welcome to GEN3 Inner Circle — Drop 03 access confirmed.';
+          nlStatus.classList.remove('hidden');
+          nlForm.reset();
+        });
+      }
+
+      // GSAP subtle entrance
+      if (window.gsap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        gsap.from('.hero-reveal > *', { opacity: 0, y: 20, duration: 0.7, stagger: 0.08, ease: 'power3.out' });
+      }
+    });
+  </script>
+
+
+</body></html>

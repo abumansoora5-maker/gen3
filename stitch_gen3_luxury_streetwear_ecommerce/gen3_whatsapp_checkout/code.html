@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Checkout — GEN3 BEYOND THE ORDINARY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5F5E5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E2E1',
+        'light-on-secondary-container': '#1C1B1B',
+        'light-tertiary': '#313030',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E6',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#1C1B1B',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#FFFFFF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#1C1B1B',
+        'dark-primary-container': '#1C1B1B',
+        'dark-on-primary-container': '#E5E2E1',
+        'dark-secondary': '#C9C6C5',
+        'dark-on-secondary': '#313030',
+        'dark-secondary-container': '#484646',
+        'dark-on-secondary-container': '#F4F0EF',
+        'dark-tertiary': '#CAC6C3',
+        'dark-on-tertiary': '#32302F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#353434',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#1C1B1B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Raleway"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-50 bg-light-background border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../cart/GEN3Cart.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-light-on-background hover:underline">
+          <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          <span>Back to Bag</span>
+        </a>
+        <a href="../home/GEN3Home.html" class="flex flex-col items-center leading-none">
+          <span class="font-display text-headline-md text-light-on-background">GEN3</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Beyond The Ordinary</span>
+        </a>
+        <div class="flex items-center gap-gutter-xs font-label text-label-sm uppercase text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[18px]">lock</span>
+          <span class="hidden sm:inline">WhatsApp Direct</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl">
+      <div class="border-b border-light-outline-variant pb-gutter-md mb-gutter-xl">
+        <p class="font-label text-label-sm uppercase text-light-on-surface-variant">Concierge Dispatch</p>
+        <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-on-background">WhatsApp Checkout</h1>
+      </div>
+
+      <form id="whatsapp-checkout-form" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Customer Details -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="border border-light-outline-variant p-gutter-lg bg-light-surface-container-lowest flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm uppercase text-light-on-background border-b border-light-outline-variant pb-gutter-sm">Delivery Details</h2>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-light-on-background">Full Name *</span>
+              <input id="cust-name" type="text" required placeholder="e.g. Arjun Nair" class="w-full bg-light-background border border-light-outline-variant focus:border-light-primary focus:ring-0 rounded-none px-gutter-md py-gutter-sm font-body text-body-md text-light-on-background placeholder:text-light-outline">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-light-on-background">Phone Number (WhatsApp) *</span>
+              <input id="cust-phone" type="tel" inputmode="numeric" required placeholder="e.g. +91 98765 43210" class="w-full bg-light-background border border-light-outline-variant focus:border-light-primary focus:ring-0 rounded-none px-gutter-md py-gutter-sm font-body text-body-md text-light-on-background placeholder:text-light-outline">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-light-on-background">Full Delivery Address *</span>
+              <textarea id="cust-address" rows="3" required placeholder="House / Flat No., Street, Landmark, City, State &amp; PIN Code" class="w-full bg-light-background border border-light-outline-variant focus:border-light-primary focus:ring-0 rounded-none px-gutter-md py-gutter-sm font-body text-body-md text-light-on-background placeholder:text-light-outline"></textarea>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-light-on-background">Delivery Notes (Optional)</span>
+              <input id="cust-notes" type="text" placeholder="Preferred delivery window or sizing note" class="w-full bg-light-background border border-light-outline-variant focus:border-light-primary focus:ring-0 rounded-none px-gutter-md py-gutter-sm font-body text-body-md text-light-on-background placeholder:text-light-outline">
+            </label>
+          </div>
+
+          <!-- Live WhatsApp Message Preview -->
+          <div class="border border-light-outline-variant p-gutter-lg bg-light-surface-container-low flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">WhatsApp Order Message Preview</span>
+              <span class="font-label text-label-sm text-light-primary">+91 7902392766</span>
+            </div>
+            <pre id="wa-preview" class="font-label text-body-sm text-light-on-background whitespace-pre-wrap bg-light-background border border-light-outline-variant p-gutter-md leading-relaxed"></pre>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <aside class="lg:col-span-5 border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm uppercase text-light-on-background border-b border-light-outline-variant pb-gutter-sm">Order Summary</h2>
+          <div id="checkout-items" class="flex flex-col gap-gutter-sm max-h-80 overflow-y-auto"></div>
+
+          <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-body text-body-md">
+              <span class="text-light-on-surface-variant">Subtotal</span>
+              <span id="co-subtotal" class="font-label font-semibold tabular-nums">₹0</span>
+            </div>
+            <div class="flex justify-between font-body text-body-md">
+              <span class="text-light-on-surface-variant">Express Shipping</span>
+              <span class="font-label uppercase">Complimentary</span>
+            </div>
+            <div class="flex justify-between items-baseline border-t border-light-outline-variant pt-gutter-sm mt-gutter-xs">
+              <span class="font-headline text-title-md uppercase">Total Amount</span>
+              <span id="co-total" class="font-label text-headline-md text-light-on-background tabular-nums">₹0</span>
+            </div>
+          </div>
+
+          <button type="submit" id="place-order-btn" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary py-gutter-md font-headline text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]">chat</span>
+            <span>Place Order via WhatsApp</span>
+          </button>
+
+          <p class="font-body text-body-sm text-light-on-surface-variant text-center">
+            Clicking Place Order opens WhatsApp (+91 7902392766) with your complete order pre-filled for instant confirmation.
+          </p>
+        </aside>
+      </form>
+    </main>
+
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant mt-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-display text-headline-md text-light-on-primary">GEN3 — BEYOND THE ORDINARY</span>
+        <p class="font-label text-label-sm text-light-outline-variant">WhatsApp Concierge: +91 7902392766</p>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="ef21b782ab578999===../../images/tee_oversized.jpg|||eece311e78201e60===../../images/acc_watch.jpg">
+    const WHATSAPP_NUMBER = '917902392766';
+    const DEFAULT_CART = [
+      { id: 'tee-01', name: 'Monolith Oversized Tee', price: 2499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDCplgSuK7OYgLqKFlBW-bM4WShMvcBpkMnJGO50VPaAARdMxvc6na62J41tZlpEVox7zZMcXVMFuFPGFcWjb1ngC6EcZrh2LMjO3OjDI3o3EqcWq95eaNZkII9qwZV-WYqKZ_WXWRzJnTJd9ue3XQicwni65vwRtU12vLOEZOy3D0ZzKjZh5PU1Cw8bWhDI6NrahCc3wtfbO_3oyDhLZ5XszCEKz2zcTDOP06mldjgc0bbzuWc4Qw', size: 'L', color: 'Obsidian Black', qty: 1 },
+      { id: 'acc-03', name: 'Chrono Stealth Steel Watch', price: 7499, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBKQPhv0SVUryUT9qv-DbU9geNYBi5tYt9iUSvHDg7HNjHxXWt0T41GUmAaZ0DP6aNiSEzaZZdND_vNfdWjRY5sYWxmV3dbTsdYdIg187KKdXYw_sOyHshpJxY8lJpS1ImyfGIe9oKGG7PWgjG8ls4zPxpimmqOS87HqlrL3klb3xACWpdxvVMMLNeDXLXpY4v-tmefs2QxYLM9CTaSv-Wuz6nwWvlIoH-t_4zSBO-Uit0Sxg', size: '40mm', color: 'Matte Black', qty: 1 }
+    ];
+
+    function getCart() {
+      try {
+        const raw = localStorage.getItem('gen3_cart');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {}
+      return DEFAULT_CART;
+    }
+
+    const cart = getCart();
+
+    function buildWhatsAppMessage() {
+      const name = document.getElementById('cust-name').value.trim() || '[Customer Name]';
+      const phone = document.getElementById('cust-phone').value.trim() || '[Phone Number]';
+      const address = document.getElementById('cust-address').value.trim() || '[Delivery Address]';
+      const notes = document.getElementById('cust-notes').value.trim();
+
+      const total = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+      const itemLines = cart.map((i, idx) =>
+        `${idx + 1}. ${i.name}\n   Size: ${i.size} | Color: ${i.color} | Qty: ${i.qty} | ₹${(i.price * i.qty).toLocaleString('en-IN')}`
+      ).join('\n');
+
+      let msg = `*NEW ORDER — GEN3 BEYOND THE ORDINARY*\n\n`;
+      msg += `*Customer Details*\n`;
+      msg += `Name: ${name}\n`;
+      msg += `Phone: ${phone}\n`;
+      msg += `Address: ${address}\n`;
+      if (notes) msg += `Notes: ${notes}\n`;
+      msg += `\n*Order Items*\n${itemLines}\n\n`;
+      msg += `*Total Amount:* ₹${total.toLocaleString('en-IN')}\n`;
+      msg += `Shipping: Complimentary Express`;
+      return msg;
+    }
+
+    function updateSummaryAndPreview() {
+      const total = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+      document.getElementById('co-subtotal').textContent = `₹${total.toLocaleString('en-IN')}`;
+      document.getElementById('co-total').textContent = `₹${total.toLocaleString('en-IN')}`;
+
+      document.getElementById('checkout-items').innerHTML = cart.map(item => `
+        <div class="flex items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+          <img src="${item.image}" alt="${item.name}" class="w-14 h-18 object-cover bg-light-surface-container border border-light-outline-variant">
+          <div class="flex-1 min-w-0">
+            <p class="font-headline text-body-sm font-semibold text-light-on-background truncate">${item.name}</p>
+            <p class="font-label text-label-sm text-light-on-surface-variant uppercase">${item.size} • ${item.color} • Qty ${item.qty}</p>
+          </div>
+          <span class="font-label text-body-sm font-semibold tabular-nums">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('wa-preview').textContent = buildWhatsAppMessage();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateSummaryAndPreview();
+
+      ['cust-name', 'cust-phone', 'cust-address', 'cust-notes'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          document.getElementById('wa-preview').textContent = buildWhatsAppMessage();
+        });
+      });
+
+      document.getElementById('whatsapp-checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const message = encodeURIComponent(buildWhatsAppMessage());
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+        window.open(waUrl, '_blank', 'noopener');
+      });
+    });
+  </script>
+
+
+</body></html>

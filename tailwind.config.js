@@ -1,0 +1,1 @@
+module.exports = { content: ['./app/**/*.{js,jsx}', './lib/**/*.{js,jsx}'], theme: { extend: { colors: { primary:'#000000', ink:'#1C1B1B', muted:'#5F5E5E', line:'#C4C7C7', panel:'#F7F3F2' }, fontFamily:{ display:['Playfair Display','serif'], sans:['Raleway','sans-serif'], mono:['Spline Sans Mono','monospace'] } } }, plugins:[] }
